@@ -114,19 +114,19 @@ function emptyState(){
 
 function sampleData(company){
   const c = [
-    {id:uid(),name:"Mike C.",role:"Lead Carpenter",phone:"",active:true},
-    {id:uid(),name:"Justin R.",role:"Carpenter",phone:"",active:true},
-    {id:uid(),name:"Dave P.",role:"Laborer",phone:"",active:true},
+    {id:uid(),name:"Alex T.",role:"Lead Carpenter",phone:"",active:true},
+    {id:uid(),name:"Sam K.",role:"Carpenter",phone:"",active:true},
+    {id:uid(),name:"Jordan M.",role:"Laborer",phone:"",active:true},
   ];
   const j = [
-    {id:uid(),client:"Brennan Residence",address:"123 Main St",type:"Kitchen Remodel",status:"Active",estimate:48500,billed:24250,notes:"Cabinets ordered. Tile sub next week."},
-    {id:uid(),client:"Piazza Residence",address:"45 Ocean Ave",type:"Deck & Siding",status:"Estimate Sent",estimate:31200,billed:0,notes:"Awaiting signed contract."},
+    {id:uid(),client:"Harper Residence",address:"123 Main St",type:"Kitchen Remodel",status:"Active",estimate:48500,billed:24250,notes:"Cabinets ordered. Tile sub next week."},
+    {id:uid(),client:"Lopez Residence",address:"45 Ocean Ave",type:"Deck & Siding",status:"Estimate Sent",estimate:31200,billed:0,notes:"Awaiting signed contract."},
   ];
   const t = todayStr();
   return {
     ...emptyState(), company, crew:c, jobs:j,
     tasks:[
-      {id:uid(),jobId:j[0].id,crewId:c[0].id,text:"Frame out pantry wall",priority:"MUST FINISH TODAY",done:false,carriedOver:false,date:t},
+      {id:uid(),jobId:j[0].id,crewId:c[0].id,text:"Frame out closet wall",priority:"MUST FINISH TODAY",done:false,carriedOver:false,date:t},
       {id:uid(),jobId:j[0].id,crewId:c[0].id,text:"Install upper cabinet boxes — left wall",priority:"HIGH PRIORITY",done:false,carriedOver:false,date:t},
       {id:uid(),jobId:j[0].id,crewId:c[1].id,text:"Hang drywall — closet wall",priority:"MUST FINISH TODAY",done:false,carriedOver:true,date:t},
       {id:uid(),jobId:j[0].id,crewId:c[2].id,text:"Sweep and stack scraps, 2nd floor",priority:"NORMAL",done:false,carriedOver:false,date:t},
